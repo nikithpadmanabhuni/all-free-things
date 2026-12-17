@@ -3,45 +3,99 @@
 <meta name="description" content="All Free Things: free courses for students, free AI websites, free tools, student offers and free hosting — every link tested, limits shown honestly, updated daily. made by nikith padmanabhuni">
 <link rel="canonical" href="https://all-free-things-nikith.vercel.app/">
 <meta name="google-site-verification" content="gubfxjmhtrypXEsFMWGzp-PkqayZAz1Hh5plRkL2bOE">
+<meta name="theme-color" content="#0a6b3f">
 <meta property="og:title" content="All Free Things — Free Courses & Free AI Websites"><meta property="og:description" content="Free courses, free AI websites, student offers. Tested links, honest limits, daily updates."><meta property="og:type" content="website"><meta property="og:url" content="https://all-free-things-nikith.vercel.app/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<script>try{var t=localStorage.getItem('aft-theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"All Free Things","url":"https://all-free-things-nikith.vercel.app/","author":{"@type":"Person","name":"Nikith Padmanabhuni","url":"https://nikithpadmanabhuni.vercel.app/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are these courses and AI websites really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every item on All Free Things has a real free plan or free learning. Where free has limits, the limit is written on the card honestly — nothing here needs a card to start."}},{"@type":"Question","name":"Is any AI website unlimited free?","acceptedAnswer":{"@type":"Answer","text":"Almost no AI website is truly unlimited free. All Free Things shows the real free limit on every card so students are not misled."}}]}]}</script>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f8f5;color:#14201a}
-header{background:linear-gradient(135deg,#0b3d2e,#127a4d);color:#fff;padding:34px 18px 26px;text-align:center}
-h1{margin:0;font-size:clamp(30px,6vw,52px)}header p{max-width:720px;margin:10px auto;font-size:17px;line-height:1.5}
-.badge{display:inline-block;background:#ffd84d;color:#14201a;font-weight:700;border-radius:999px;padding:5px 14px;font-size:14px}
-main{max-width:1120px;margin:auto;padding:18px}
-.controls{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 14px}
-input[type=search],select{font-size:16px;padding:12px 14px;border:2px solid #127a4d;border-radius:12px;background:#fff}
-input[type=search]{flex:1;min-width:200px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.chip{border:2px solid #127a4d;background:#fff;color:#0b3d2e;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;cursor:pointer;min-height:44px}
-.chip.on{background:#127a4d;color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.card{background:#fff;border:1px solid #dce6de;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
-.card h3{margin:0;font-size:20px}.cat{font-size:13px;font-weight:700;color:#127a4d;text-transform:uppercase;letter-spacing:.04em}
-.gives{font-size:16px;line-height:1.45}.limit{font-size:14px;background:#fff7d6;border-radius:8px;padding:7px 10px}
-.meta{font-size:13px;color:#3d5547}.open{margin-top:auto;background:#127a4d;color:#fff;text-align:center;text-decoration:none;font-weight:700;border-radius:10px;padding:12px;font-size:16px}
-section.box{background:#fff;border:1px solid #dce6de;border-radius:16px;padding:20px;margin:22px 0}
-h2{margin-top:0}.stars button{font-size:30px;background:none;border:none;cursor:pointer;color:#bbb;padding:4px}.stars button.on{color:#f5a623}
-form input,form textarea{width:100%;font-size:16px;padding:11px;border:2px solid #9db8a8;border-radius:10px;margin:6px 0}
-form button{background:#0b3d2e;color:#fff;border:none;border-radius:10px;padding:13px 22px;font-size:16px;font-weight:700;cursor:pointer}
-.review{border-top:1px solid #e3ece5;padding:10px 0}
-footer{text-align:center;padding:24px;font-size:15px}footer a{color:#0b3d2e;font-weight:700}
-@media(prefers-color-scheme:dark){body{background:#0e1712;color:#e8f2ec}.card,section.box{background:#16241b;border-color:#2a4033}input[type=search],select,form input,form textarea{background:#16241b;color:#e8f2ec}.chip{background:#16241b;color:#bfe6cf}.limit{background:#2c2a14}.meta{color:#a9c4b2}}
+:root{color-scheme:light;--bg:#f3f7f0;--surface:#fff;--ink:#10231a;--muted:#3f5a4b;--line:#d7e4d8;--primary:#0a6b3f;--primary-ink:#fff;--primary-dark:#074c2d;--sun:#ffc531;--sun-ink:#10231a;--limit-bg:#fff3c4;--limit-ink:#5a4a00;--shadow:0 10px 30px rgba(16,55,35,.10);--focus:#b54708}
+html[data-theme=dark]{color-scheme:dark;--bg:#0b1410;--surface:#15241b;--ink:#f2f7f3;--muted:#c6dbcf;--line:#2c4636;--primary:#35c978;--primary-ink:#062015;--primary-dark:#35c978;--limit-bg:#2b2a16;--limit-ink:#ffe9a8;--shadow:0 10px 30px rgba(0,0,0,.35);--focus:#ffc531}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--sun);color:var(--sun-ink);padding:10px 16px;z-index:9;font-weight:800}
+header{background:#074c2d;color:#fff;padding:26px 18px 34px}
+.wrap{max-width:1140px;margin:auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}
+.brand{font-weight:900;font-size:19px;letter-spacing:-.02em}.brand b{color:var(--sun)}
+#themeBtn{background:#fff;color:#10231a;border:0;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:800;cursor:pointer;min-height:44px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}
+.badge{display:inline-block;background:var(--sun);color:var(--sun-ink);font-weight:800;border-radius:999px;padding:6px 15px;font-size:14px}
+h1{margin:14px 0 10px;font-size:clamp(42px,7vw,72px);line-height:.98;letter-spacing:-.035em;text-wrap:balance}
+h1 .free{color:var(--sun)}
+header p.lead{max-width:640px;margin:0;font-size:19px;line-height:1.55;color:#eaf6ee}
+#count{font-weight:800;color:#fff;margin:16px 0 0}
+.ticket{background:var(--sun);color:var(--sun-ink);border-radius:22px;padding:24px;transform:rotate(2deg);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.ticket .zero{font-size:clamp(56px,8vw,84px);font-weight:950;line-height:1;letter-spacing:-.04em}
+.ticket p{margin:6px 0 14px;font-weight:700;font-size:17px}
+.ticket ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-weight:700}
+.ticket li{display:flex;justify-content:space-between;gap:14px;border-top:2px dashed rgba(16,35,26,.35);padding-top:7px}
+main{max-width:1140px;margin:auto;padding:0 18px 10px}
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:16px 0 10px}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap}
+input[type=search],select{font:inherit;font-size:16px;padding:13px 16px;border:2px solid var(--primary);border-radius:14px;background:var(--surface);color:var(--ink);min-height:52px}
+input[type=search]{flex:1;min-width:210px}
+.chips{display:flex;gap:9px;margin:13px 0 6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chip{flex:0 0 auto;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 17px;font-size:15.5px;font-weight:800;cursor:pointer;min-height:46px}
+.chip .n{opacity:.75;font-weight:700}
+.chip.on{background:var(--primary);border-color:var(--primary);color:var(--primary-ink)}
+#resultCount{color:var(--muted);font-weight:700;margin:8px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow);transition:transform .18s ease,border-color .18s ease}
+@media(hover:hover){.card:hover{transform:translateY(-4px);border-color:var(--cat,#0a6b3f)}}
+.cardtop{display:flex;align-items:center;gap:11px}
+.mono{width:46px;height:46px;flex:0 0 46px;border-radius:14px;display:grid;place-items:center;font-weight:950;font-size:20px;background:var(--cat-bg,#d9f5e6);color:var(--cat-ink,#067647)}
+.cat{font-size:13.5px;font-weight:900;padding:5px 11px;border-radius:999px;background:var(--cat-bg,#d9f5e6);color:var(--cat-ink,#067647)}
+.card[data-cat="Courses"]{--cat:#175cd3;--cat-bg:#e0ebff;--cat-ink:#0b3d91}
+.card[data-cat="AI Websites"]{--cat:#a4136b;--cat-bg:#ffe0ef;--cat-ink:#7d0d51}
+.card[data-cat="Free Tools"]{--cat:#067647;--cat-bg:#d3f4e2;--cat-ink:#045c38}
+.card[data-cat="Student Offers"]{--cat:#b54708;--cat-bg:#ffe9d2;--cat-ink:#8a3605}
+.card[data-cat="Free Hosting"]{--cat:#363f9e;--cat-bg:#e2e5ff;--cat-ink:#272e78}
+html[data-theme=dark] .card[data-cat="Courses"]{--cat-bg:#18325e;--cat-ink:#b9d2ff}
+html[data-theme=dark] .card[data-cat="AI Websites"]{--cat-bg:#471631;--cat-ink:#ffc2dd}
+html[data-theme=dark] .card[data-cat="Free Tools"]{--cat-bg:#0e3d2a;--cat-ink:#a7ecc9}
+html[data-theme=dark] .card[data-cat="Student Offers"]{--cat-bg:#4a2a0d;--cat-ink:#ffd3a3}
+html[data-theme=dark] .card[data-cat="Free Hosting"]{--cat-bg:#232a5e;--cat-ink:#c3c9ff}
+.card h3{margin:0;font-size:22px;line-height:1.2;letter-spacing:-.015em}
+.gives{margin:0;font-size:16.5px}
+.limit{margin:0;font-size:15px;font-weight:650;background:var(--limit-bg);color:var(--limit-ink);border-radius:11px;padding:9px 12px}
+.meta{display:flex;flex-wrap:wrap;gap:7px;margin:0}
+.meta span{font-size:13.5px;font-weight:750;color:var(--muted);border:1.5px solid var(--line);border-radius:999px;padding:3px 10px}
+.open{margin-top:auto;background:var(--primary);color:var(--primary-ink);text-align:center;text-decoration:none;font-weight:900;border-radius:13px;padding:14px;font-size:16.5px;min-height:52px;display:grid;place-items:center}
+.open:hover{filter:brightness(1.08)}
+#empty{background:var(--surface);border:2px dashed var(--line);border-radius:18px;padding:34px;text-align:center;font-size:18px;font-weight:700}
+section.box{background:var(--surface);border:1.5px solid var(--line);border-radius:20px;padding:26px;margin:26px 0;box-shadow:var(--shadow)}
+h2{margin:0 0 12px;font-size:clamp(25px,4vw,34px);letter-spacing:-.025em}
+.stars button{font-size:34px;background:none;border:none;cursor:pointer;color:#8a9a8f;padding:6px;min-width:46px;min-height:46px}
+.stars button.on{color:#d97706}
+html[data-theme=dark] .stars button{color:#7d9385}html[data-theme=dark] .stars button.on{color:#ffc531}
+form label{font-weight:800;display:block;margin-top:12px}
+form input,form textarea{width:100%;font:inherit;font-size:16px;padding:13px;border:2px solid var(--line);border-radius:12px;margin-top:6px;background:var(--bg);color:var(--ink)}
+form button[type=submit]{background:var(--primary);color:var(--primary-ink);border:none;border-radius:13px;padding:14px 26px;font-size:16.5px;font-weight:900;cursor:pointer;margin-top:14px;min-height:52px}
+.review{border-top:1.5px solid var(--line);padding:12px 0}.review .meta2{color:var(--muted)}
+footer{text-align:center;padding:30px 18px 40px;font-size:15.5px;color:var(--muted)}footer a{color:var(--primary-dark);font-weight:900}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.ticket{transform:none}header{padding-top:20px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.ticket{transform:none}}
 </style></head><body>
-<header><span class="badge">100% FREE · NO CARD TO START · UPDATED DAILY</span>
-<h1>All Free Things</h1>
-<p>Free courses for students, free AI websites, free tools, student offers and free hosting — every link tested, every free limit shown honestly. New free things added daily.</p>
-<p id="count"></p></header>
+<a class="skip" href="#grid">Skip to free things</a>
+<header><div class="wrap">
+<div class="topbar"><span class="brand">All <b>Free</b> Things</span><button id="themeBtn" type="button" aria-label="Switch colour theme">🌙 Dark</button></div>
+<div class="hero"><div>
+<span class="badge">100% FREE · NO CARD TO START · UPDATED DAILY</span>
+<h1>Every <span class="free">free</span> thing a student needs.</h1>
+<p class="lead">Free courses, free AI websites, free tools, student offers and free hosting — every link tested, every free limit shown honestly. New free things added daily.</p>
+<p id="count">Loading free things…</p></div>
+<aside class="ticket" aria-label="Price summary"><div class="zero">₹0</div><p>to start. No card. No hidden catch — limits are written on every card.</p>
+<ul id="catCounts"></ul></aside>
+</div></div></header>
 <main>
-<div class="controls"><input type="search" id="q" placeholder="Search: python, AI image, certificate, hosting…" aria-label="Search free things">
-<select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="name">Name A–Z</option></select></div>
-<div class="chips" id="chips"></div>
+<div class="controls"><div class="searchrow"><input type="search" id="q" placeholder="Search: python, AI image, certificate, hosting…" aria-label="Search free things">
+<select id="sort" aria-label="Sort free things"><option value="new">Newest first</option><option value="name">Name A–Z</option></select></div>
+<div class="chips" id="chips" role="group" aria-label="Categories"></div></div>
+<p id="resultCount" role="status"></p>
 <div class="grid" id="grid"></div>
-<p id="empty" hidden>No free thing matches. Try another word.</p>
+<p id="empty" hidden>No free thing matches that search.<br>Try a shorter word — like “AI”, “python” or “hosting”.</p>
 
 <section class="box"><h2>Are these really free?</h2>
 <p><strong>Yes — every item here has a real free plan or free learning, and none needs a card to start.</strong> Honest truth: almost no AI website is truly “unlimited” free, so each card shows the real free limit (daily credits, free plan, audit-only, student verification). Courses marked “certificate fee” are free to learn; only the paper certificate costs money.</p>
@@ -50,9 +104,9 @@ footer{text-align:center;padding:24px;font-size:15px}footer a{color:#0b3d2e;font
 <section class="box"><h2>Student reviews</h2><div id="reviews"><p>No reviews yet — be the first.</p></div>
 <h3>Give your review</h3>
 <form id="rform"><div class="stars" id="stars" aria-label="Your rating"></div>
-<input id="rname" placeholder="Your name" required maxlength="40">
-<textarea id="rtext" placeholder="What free thing helped you?" required maxlength="300"></textarea>
+<label for="rname">Your name</label><input id="rname" placeholder="Your name" required maxlength="40">
+<label for="rtext">Your review</label><textarea id="rtext" placeholder="What free thing helped you?" required maxlength="300"></textarea>
 <button type="submit">Send review</button><p id="rmsg" role="status"></p></form></section>
 </main>
 <footer>made by nikith padmanabhuni · <a href="https://nikithpadmanabhuni.vercel.app/">Portfolio</a><br>Nikith Padmanabhuni — Web &amp; App Developer, Ongole</footer>
-<script src="app.js" defer></script></body></html>
+<script src="app.js?v=2" defer></script></body></html>

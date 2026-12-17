@@ -1,19 +1,38 @@
 let items=[],cat='All',rating=5;
 const $=id=>document.getElementById(id);
-fetch('data.json').then(r=>r.json()).then(d=>{items=d.items;$('count').textContent=items.length+' free things · last updated '+d.updated;chips();render();});
-function chips(){const cats=['All',...new Set(items.map(i=>i.cat))];$('chips').innerHTML=cats.map(c=>`<button class="chip${c===cat?' on':''}" data-c="${c}">${c}</button>`).join('');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// theme toggle
+function themeLabel(){$('themeBtn').textContent=document.documentElement.dataset.theme==='dark'?'☀️ Light':'🌙 Dark';}
+themeLabel();
+$('themeBtn').onclick=()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+document.documentElement.dataset.theme=next;try{localStorage.setItem('aft-theme',next)}catch(e){}themeLabel();};
+fetch('data.json').then(r=>r.json()).then(d=>{items=d.items;
+$('count').textContent=items.length+' free things · last updated '+d.updated;
+const counts={};items.forEach(i=>counts[i.cat]=(counts[i.cat]||0)+1);
+$('catCounts').innerHTML=Object.entries(counts).map(([c,n])=>`<li><span>${esc(c)}</span><span>${n} free</span></li>`).join('');
+chips(counts);render();}).catch(()=>{$('count').textContent='Could not load the list. Please refresh.';});
+function chips(counts){counts=counts||{};if(!Object.keys(counts).length)items.forEach(i=>counts[i.cat]=(counts[i.cat]||0)+1);
+const cats=['All',...Object.keys(counts)];
+$('chips').innerHTML=cats.map(c=>`<button class="chip${c===cat?' on':''}" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)} <span class="n">${c==='All'?items.length:counts[c]}</span></button>`).join('');
 document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;chips();render();});}
-function render(){const q=$('q').value.toLowerCase();let list=items.filter(i=>(cat==='All'||i.cat===cat)&&((i.name+' '+i.gives+' '+i.tags+' '+i.cat).toLowerCase().includes(q)));
-if($('sort').value==='name')list.sort((a,b)=>a.name.localeCompare(b.name));else list.sort((a,b)=>b.added.localeCompare(a.added));
+function render(){const q=$('q').value.trim().toLowerCase();
+let list=items.filter(i=>(cat==='All'||i.cat===cat)&&((i.name+' '+i.gives+' '+i.tags+' '+i.cat).toLowerCase().includes(q)));
+list=[...list].sort($('sort').value==='name'?(a,b)=>a.name.localeCompare(b.name):(a,b)=>b.added.localeCompare(a.added)||a.name.localeCompare(b.name));
 $('empty').hidden=list.length>0;
-$('grid').innerHTML=list.map(i=>`<article class="card"><span class="cat">${i.cat}</span><h3>${i.name}</h3><p class="gives">${i.gives}</p><p class="limit">Free limit: ${i.limit}</p><p class="meta">${i.card} · Link: ${i.status} · Added ${i.added}</p><a class="open" href="${i.url}" target="_blank" rel="noopener">Open free →</a></article>`).join('');}
+$('resultCount').textContent=list.length===items.length?`Showing all ${list.length} free things`:`Showing ${list.length} of ${items.length} free things`;
+$('grid').innerHTML=list.map(i=>`<article class="card" data-cat="${esc(i.cat)}">
+<div class="cardtop"><span class="mono" aria-hidden="true">${esc(i.name.trim()[0]||'F')}</span><span class="cat">${esc(i.cat)}</span></div>
+<h3>${esc(i.name)}</h3><p class="gives">${esc(i.gives)}</p>
+<p class="limit">Free limit: ${esc(i.limit)}</p>
+<p class="meta"><span>${esc(i.card)}</span><span>Link: ${esc(i.status)}</span><span>Added ${esc(i.added)}</span></p>
+<a class="open" href="${esc(i.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(i.name)} free in a new tab">Open free</a></article>`).join('');}
 $('q').oninput=render;$('sort').onchange=render;
 // reviews: positive (4-5 star) shown publicly; lower ratings saved privately, not displayed
 const KEY='aft-reviews';
 function loadReviews(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
 function showReviews(){const pos=loadReviews().filter(r=>r.rating>=4);
-$('reviews').innerHTML=pos.length?pos.map(r=>`<div class="review"><strong>${'★'.repeat(r.rating)}</strong> ${r.text.replace(/</g,'&lt;')}<br><span class="meta">— ${r.name.replace(/</g,'&lt;')}</span></div>`).join(''):'<p>No reviews yet — be the first.</p>';}
-function drawStars(){$('stars').innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" class="${n<=rating?'on':''}" aria-label="${n} stars">★</button>`).join('');
+$('reviews').innerHTML=pos.length?pos.map(r=>`<div class="review"><strong>${'★'.repeat(r.rating)}</strong> ${esc(r.text)}<br><span class="meta2">— ${esc(r.name)}</span></div>`).join(''):'<p>No reviews yet — be the first.</p>';}
+function drawStars(){$('stars').innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" class="${n<=rating?'on':''}" aria-label="${n} stars" aria-pressed="${n===rating}">★</button>`).join('');
 document.querySelectorAll('#stars button').forEach(b=>b.onclick=()=>{rating=+b.dataset.n;drawStars();});}
 drawStars();showReviews();
 $('rform').onsubmit=e=>{e.preventDefault();const r={name:$('rname').value.trim(),text:$('rtext').value.trim(),rating,at:new Date().toISOString()};
