@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://all-free-things-nikith.vercel.app/sitemap.xml

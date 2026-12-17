@@ -1,0 +1,4 @@
+# All Free Things
+Free courses for students, free AI websites, free tools, student offers and free hosting. Every link tested daily, free limits shown honestly, no card needed to start.
+Made by Nikith Padmanabhuni, Web & App Developer, Ongole. Portfolio: https://nikithpadmanabhuni.vercel.app/
+Data: https://all-free-things-nikith.vercel.app/data.json
