@@ -572,6 +572,94 @@
    "tags": "database postgres",
    "added": "2026-12-17",
    "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "OpenCode",
+   "url": "https://opencode.ai/",
+   "cat": "AI Websites",
+   "gives": "Open-source AI coding agent with free models to start",
+   "limit": "Free models are limited-time with limits, not unlimited; own key/local model also works",
+   "card": "No card for free models",
+   "tags": "coding agent open source gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
+  },
+  {
+   "name": "ComfyUI",
+   "url": "https://www.comfy.org/",
+   "cat": "AI Websites",
+   "gives": "Free open-source AI image/video workflows on your computer",
+   "limit": "Local app free; needs your hardware/GPU and models, cloud/partner nodes may cost",
+   "card": "No card for local app",
+   "tags": "image video open source local gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
+  },
+  {
+   "name": "Cline",
+   "url": "https://github.com/cline/cline",
+   "cat": "AI Websites",
+   "gives": "Free open-source AI coding agent for VS Code and terminal",
+   "limit": "Agent free; use free/local model or your own API key, cloud models may cost",
+   "card": "No card for agent/local model",
+   "tags": "coding vscode open source gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
+  },
+  {
+   "name": "Presenton",
+   "url": "https://github.com/presenton/presenton",
+   "cat": "AI Websites",
+   "gives": "Free open-source AI presentation maker, editable PPTX/PDF export",
+   "limit": "Self-host/desktop free; use local model or your own API key, cloud may cost",
+   "card": "No card for open-source version",
+   "tags": "presentation ppt slides open source gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
+  },
+  {
+   "name": "goose",
+   "url": "https://goose-docs.ai/",
+   "cat": "AI Websites",
+   "gives": "Free open-source AI agent for coding, research and automation",
+   "limit": "Agent free; use local model free or your own API key/provider",
+   "card": "No card for agent/local model",
+   "tags": "ai agent automation open source gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
+  },
+  {
+   "name": "Voicebox",
+   "url": "https://voicebox.sh",
+   "cat": "AI Websites",
+   "gives": "Free local AI voice studio: speech, dictation and voice tools",
+   "limit": "Free open-source local app; model licences and hardware limits apply, clone only voices you have rights to",
+   "card": "No card",
+   "tags": "voice speech dictation open source gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
+  },
+  {
+   "name": "Zed",
+   "url": "https://zed.dev/",
+   "cat": "Free Tools",
+   "gives": "Free fast open-source code editor with AI agent support",
+   "limit": "Personal editor free; hosted AI paid, own API key/local/external agent works",
+   "card": "No card for Personal",
+   "tags": "code editor ai open source gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
+  },
+  {
+   "name": "Read Aloud",
+   "url": "https://chromewebstore.google.com/detail/read-aloud-a-text-to-spee/hdhinadidafjejdhmfkjgnolgimiaplp",
+   "cat": "Free Tools",
+   "gives": "Free text-to-speech reader for web pages, PDFs and Google Docs",
+   "limit": "Free with browser voices; premium cloud voices may need purchase/API key",
+   "card": "No card for browser voices",
+   "tags": "text to speech study pdf docs gofreealts",
+   "added": "2026-12-17",
+   "status": "working ✓"
   }
  ]
 }
