@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -76,7 +76,7 @@
    "card": "No card",
    "tags": "azure ai microsoft",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "AWS Skill Builder",
@@ -131,7 +131,7 @@
    "card": "No card",
    "tags": "maths science school",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "MIT OpenCourseWare",
@@ -142,7 +142,7 @@
    "card": "No card",
    "tags": "mit engineering",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "MDN Web Docs",
@@ -538,7 +538,7 @@
    "card": "No card",
    "tags": "hosting static github",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Firebase Spark",
@@ -582,7 +582,7 @@
    "card": "No card for free models",
    "tags": "coding agent open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "ComfyUI",
@@ -593,7 +593,7 @@
    "card": "No card for local app",
    "tags": "image video open source local gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Cline",
@@ -604,7 +604,7 @@
    "card": "No card for agent/local model",
    "tags": "coding vscode open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Presenton",
@@ -615,7 +615,7 @@
    "card": "No card for open-source version",
    "tags": "presentation ppt slides open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "goose",
@@ -626,7 +626,7 @@
    "card": "No card for agent/local model",
    "tags": "ai agent automation open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Voicebox",
@@ -637,7 +637,7 @@
    "card": "No card",
    "tags": "voice speech dictation open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Zed",
@@ -648,7 +648,7 @@
    "card": "No card for Personal",
    "tags": "code editor ai open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Read Aloud",
@@ -659,7 +659,29 @@
    "card": "No card for browser voices",
    "tags": "text to speech study pdf docs gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Applied AI Course — Generative AI",
+   "url": "https://www.appliedaicourse.com/blog/free-courses/generative-ai-course/",
+   "cat": "Courses",
+   "gives": "Free Generative AI course + free certificate with verification link",
+   "limit": "Truly free course, assessment and certificate; short form, no payment",
+   "card": "No card",
+   "tags": "generative ai certificate free course",
+   "added": "2026-12-18",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Freebuff",
+   "url": "https://freebuff.com/",
+   "cat": "AI Websites",
+   "gives": "Free AI coding agent + chat, ad-funded",
+   "limit": "Free, ads shown; prompts may be analysed to personalise ads; daily limits may apply outside unlimited countries",
+   "card": "No card",
+   "tags": "ai coding chat agent free ads",
+   "added": "2026-12-18",
+   "status": "working ✓ (bot-protected)"
   }
  ]
 }
