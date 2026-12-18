@@ -21,7 +21,7 @@
    "card": "No card",
    "tags": "computer science harvard",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "The Odin Project",
@@ -65,7 +65,7 @@
    "card": "No card",
    "tags": "iit engineering india",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Microsoft Learn",
@@ -76,7 +76,7 @@
    "card": "No card",
    "tags": "azure ai microsoft",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "AWS Skill Builder",
@@ -120,7 +120,7 @@
    "card": "No card",
    "tags": "ai data cybersecurity credential",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Khan Academy",
@@ -274,7 +274,7 @@
    "card": "No card",
    "tags": "search research",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Microsoft Copilot",
@@ -318,7 +318,7 @@
    "card": "No card",
    "tags": "ai apps models",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Canva",
@@ -362,7 +362,7 @@
    "card": "No card",
    "tags": "music song",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "v0 by Vercel",
@@ -384,7 +384,7 @@
    "card": "No card",
    "tags": "app builder coding",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Photopea",
@@ -395,7 +395,7 @@
    "card": "No card",
    "tags": "photo editor design",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "TinyPNG",
@@ -417,7 +417,7 @@
    "card": "No card",
    "tags": "pdf tools",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Figma",
@@ -450,7 +450,7 @@
    "card": "No card",
    "tags": "student developer tools",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "JetBrains for Students",
@@ -483,7 +483,7 @@
    "card": "No card",
    "tags": "cloud aws student",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Canva for Education",
@@ -538,7 +538,7 @@
    "card": "No card",
    "tags": "hosting static github",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Firebase Spark",
@@ -582,7 +582,7 @@
    "card": "No card for free models",
    "tags": "coding agent open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "ComfyUI",
@@ -604,7 +604,7 @@
    "card": "No card for agent/local model",
    "tags": "coding vscode open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Presenton",
@@ -615,7 +615,7 @@
    "card": "No card for open-source version",
    "tags": "presentation ppt slides open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "goose",
@@ -626,7 +626,7 @@
    "card": "No card for agent/local model",
    "tags": "ai agent automation open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Voicebox",
@@ -659,7 +659,7 @@
    "card": "No card for browser voices",
    "tags": "text to speech study pdf docs gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Applied AI Course — Generative AI",
@@ -682,6 +682,42 @@
    "tags": "ai coding chat agent free ads",
    "added": "2026-12-18",
    "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Braintrust",
+   "url": "https://www.braintrustdata.com/",
+   "cat": "AI Websites",
+   "gives": "Evals, prompt playground, and data management for Gen AI. Free plan gives upto 1,000 private eval rows/week.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "generative ai free",
+   "added": "2026-12-18",
+   "status": "working ✓ (bot-protected)",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "BylineCV",
+   "url": "https://bylinecv.com/",
+   "cat": "Courses",
+   "gives": "Form-based CV and cover letter builder to pass ATS filters and organize all your versions in one place. Free forever for core CV building, exports, and storage, with daily AI limits.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "education and career development free",
+   "added": "2026-12-18",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "Beste",
+   "url": "https://beste.co",
+   "cat": "Free Tools",
+   "gives": "A composition-first website builder based on shadcn/ui blocks. The free plan lets you connect your own custom domain, and includes unlimited pages, multi-language support, blog, forms, and hosting.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "design and ui free",
+   "added": "2026-12-18",
+   "status": "working ✓",
+   "source": "free-for.dev"
   }
  ]
 }

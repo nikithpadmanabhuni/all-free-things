@@ -1,8 +1,8 @@
 # All Free Things
-62 tested free links: 19 free courses, 24 free AI websites, 7 free tools, 5 student offers, 7 free hosting — honest limits, daily updates, new UI with light/dark mode.
+65 tested free links: 20 free courses, 25 free AI websites, 8 free tools, 5 student offers, 7 free hosting— honest limits, daily updates, new UI with light/dark mode.
 Live: https://all-free-things-nikith.vercel.app/
 made by nikith padmanabhuni · Portfolio https://nikithpadmanabhuni.vercel.app/
-## Daily update
-- `node scripts/check-links.mjs` tests every link in data.json and updates status/date.
-- GitHub Action runs it daily and commits changes.
-- New items: add to data.json (name,url,cat,gives,limit,card,tags,added) after verifying free + trusted + no card.
+## Automatic daily research (the website updates itself)
+- GitHub Action `.github/workflows/auto-research.yml` runs daily 10:00 AM IST (and on manual dispatch).
+- `node scripts/auto-research.mjs` researches free-for.dev, GitHub Search API and Hacker News, verifies each new link live, dedupes against data.json, posts max 3 verified free items/day with honest limits, syncs counts in index.html/README/llms.txt, updates sitemap lastmod, pings IndexNow.
+- `node scripts/check-links.mjs` then re-tests every link. The Action commits + pushes; Vercel deploy via Git integration or VERCEL_DEPLOY_HOOK secret.
