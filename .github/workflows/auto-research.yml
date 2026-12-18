@@ -1,0 +1,39 @@
+name: Auto research free websites daily
+on:
+  schedule:
+    - cron: '30 4 * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: auto-research
+jobs:
+  research-and-post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Research free websites and post verified new links
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAX_ADD: '3'
+        run: node scripts/auto-research.mjs
+      - name: Verify every link on the site
+        run: node scripts/check-links.mjs
+      - name: Commit and push updates
+        run: |
+          git config user.name "all-free-things-bot"
+          git config user.email "actions@github.com"
+          git add data.json index.html README.md llms.txt sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No changes today"
+          else
+            git commit -m "Auto-research: post new verified free links $(date -u +%F)"
+            git push
+          fi
+      - name: Trigger Vercel deploy (if deploy hook secret is set)
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; else echo "No VERCEL_DEPLOY_HOOK secret"; fi
