@@ -274,7 +274,7 @@
    "card": "No card",
    "tags": "search research",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Microsoft Copilot",
@@ -754,6 +754,42 @@
    "added": "2026-12-19",
    "status": "working ✓",
    "source": "Penpot pricing"
+  },
+  {
+   "name": "evalship",
+   "url": "https://evalship.com",
+   "cat": "AI Websites",
+   "gives": "Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "generative ai free",
+   "added": "2026-12-19",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "Cisco Networking Academy",
+   "url": "https://netacad.com/",
+   "cat": "Courses",
+   "gives": "Offers free certification-aligned courses in topics like cybersecurity, networking, and Python.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "education and career development free",
+   "added": "2026-12-19",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "BoxySVG",
+   "url": "https://boxy-svg.com",
+   "cat": "Free Tools",
+   "gives": "A free installable Web app for drawing SVGs and exporting in SVG, PNG, jpeg, and other formats.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "design and ui free",
+   "added": "2026-12-19",
+   "status": "working ✓",
+   "source": "free-for.dev"
   }
  ]
 }
