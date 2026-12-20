@@ -4,3 +4,5 @@ Made by Nikith Padmanabhuni, Web & App Developer, Ongole. Portfolio: https://nik
 Data: https://all-free-things-nikith.vercel.app/data.json
 
 Security: /.well-known/security.txt — contact hjkg67773@gmail.com. We never ask for OTPs or passwords by chat, call or email.
+
+More free tools by Nikith Padmanabhuni: StudyLens https://study-lens-nikith.vercel.app/ · SkillSwap https://skillswap-campus-e41d7.web.app/ · AirDraw Pro https://air-draw-pro-72a8c.web.app/ (daily self-updating link checks continue).
