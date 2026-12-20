@@ -28,7 +28,7 @@ R=[
 ("Microsoft Copilot","https://copilot.microsoft.com/","AI Websites","Free AI chat and image creation","Free with limits","No card","chatbot image microsoft"),
 ("NotebookLM","https://notebooklm.google.com/","AI Websites","Study PDFs/notes with AI + audio overview","Free plan with limits","No card","study notes pdf"),
 ("Google AI Studio","https://aistudio.google.com/","AI Websites","Try Gemini models + free API tier","Free tier rate limits","No card","api gemini developer"),
-("Hugging Face Spaces","https://huggingface.co/spaces","AI Websites","Thousands of free AI demos/apps","Free; queues/limits","No card","ai apps models"),
+("Hugging Face Spaces","https://huggingface.co/spaces","AI Websites","Thousands of free AI apps","Free; queues/limits","No card","ai apps models"),
 ("Canva","https://www.canva.com/","AI Websites","Design posters, resumes, social posts + AI tools","Free plan; premium assets locked","No card","design poster resume"),
 ("Leonardo AI","https://leonardo.ai/","AI Websites","AI image generation","Free daily tokens, not unlimited","No card","image generation"),
 ("Ideogram","https://ideogram.ai/","AI Websites","AI images with readable text","Free plan weekly limits","No card","image text poster"),
