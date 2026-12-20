@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -274,7 +274,7 @@
    "card": "No card",
    "tags": "search research",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Microsoft Copilot",
@@ -790,6 +790,39 @@
    "added": "2026-12-19",
    "status": "working ✓",
    "source": "free-for.dev"
+  },
+  {
+   "name": "Exam Prep Karo",
+   "url": "https://examprepkaro.education.gov.in/#why",
+   "cat": "Courses",
+   "gives": "Govt free JEE Main crash course, NEET + UGC NET mock tests, live doubt clearing",
+   "limit": "Truly free (Ministry of Education); OTP login",
+   "card": "No card",
+   "tags": "jee neet ugc net exam india government mock test",
+   "added": "2026-12-20",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Revolte",
+   "url": "https://revolte.ai/",
+   "cat": "AI Websites",
+   "gives": "AI agents plan, build and test code tasks; you approve what ships",
+   "limit": "Free forever: 1 project, up to 3 users, 35 AI credits/repo/month",
+   "card": "No card",
+   "tags": "ai coding agent software workflow github",
+   "added": "2026-12-20",
+   "status": "working ✓"
+  },
+  {
+   "name": "Spur Monocle Community",
+   "url": "https://spur.us/blog/monocle-ai-bot-traffic-monitoring-blocking",
+   "cat": "Free Tools",
+   "gives": "See and block AI/bot traffic on your website",
+   "limit": "Free: 10 million session assessments/month; deploy via Cloudflare/Fastly/CloudFront",
+   "card": "No card",
+   "tags": "bot ai traffic security website cloudflare",
+   "added": "2026-12-20",
+   "status": "working ✓ (bot-protected)"
   }
  ]
 }
