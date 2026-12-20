@@ -822,7 +822,43 @@
    "card": "No card",
    "tags": "bot ai traffic security website cloudflare",
    "added": "2026-12-20",
-   "status": "working ✓ (bot-protected)"
+   "status": "check: HTTP 429"
+  },
+  {
+   "name": "Gonka Broker",
+   "url": "https://gonkabroker.com/",
+   "cat": "AI Websites",
+   "gives": "OpenAI-compatible API for open-source models served over the decentralized Gonka.ai GPU network. 1M+ free tokens monthly. Easy integration with many AI tools.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "generative ai free",
+   "added": "2026-12-20",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "CloudCertPrep",
+   "url": "https://cloudcertprep.io",
+   "cat": "Courses",
+   "gives": "Free, open-source AWS certification practice exams with 1,050+ questions for CLF-C02. Features timed mock exams, domain practice, spaced repetition, and progress tracking.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "education and career development free",
+   "added": "2026-12-20",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "BrandIcons",
+   "url": "https://brandicons.dev",
+   "cat": "Free Tools",
+   "gives": "Favicon API. AI-based discovery for domains without icons or even without web servers. Free tier includes 500,000 requests per month with attribution.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "design and ui free",
+   "added": "2026-12-20",
+   "status": "working ✓",
+   "source": "free-for.dev"
   }
  ]
 }
