@@ -728,7 +728,7 @@
    "card": "No card",
    "tags": "ai certificate india samsung intel beginner",
    "added": "2026-12-19",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "Samsung India official"
   },
   {
@@ -822,7 +822,7 @@
    "card": "No card",
    "tags": "bot ai traffic security website cloudflare",
    "added": "2026-12-20",
-   "status": "working ✓ (bot-protected)"
+   "status": "check: HTTP 429"
   },
   {
    "name": "Gonka Broker",
@@ -903,6 +903,42 @@
    "tags": "scheduling booking calendar meetings ai",
    "added": "2026-12-21",
    "status": "working ✓"
+  },
+  {
+   "name": "Langfuse",
+   "url": "https://langfuse.com/",
+   "cat": "AI Websites",
+   "gives": "Open-source LLM engineering platform that helps teams collaboratively debug, analyze, and iterate on their LLM applications. Free forever plan includes 50k observations per month and all platform features. #opensource",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "generative ai free",
+   "added": "2026-12-21",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "CodeTrain",
+   "url": "https://codetrain.ai",
+   "cat": "Courses",
+   "gives": "AI coding tutor that teaches you on your own codebase and never writes the code for you. Free tier: 10 in-browser lessons/month, Python/JS run client-side, no card required.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "education and career development free",
+   "added": "2026-12-21",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "Calendar Icons Generator",
+   "url": "https://calendariconsgenerator.app/",
+   "cat": "Free Tools",
+   "gives": "Generate an entire year's worth of unique icons in a single click, absolutely FREE",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "design and ui free",
+   "added": "2026-12-21",
+   "status": "working ✓",
+   "source": "free-for.dev"
   }
  ]
 }
