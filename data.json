@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -728,7 +728,7 @@
    "card": "No card",
    "tags": "ai certificate india samsung intel beginner",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "Samsung India official"
   },
   {
@@ -822,7 +822,7 @@
    "card": "No card",
    "tags": "bot ai traffic security website cloudflare",
    "added": "2026-12-20",
-   "status": "check: HTTP 429"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Gonka Broker",
@@ -859,6 +859,50 @@
    "added": "2026-12-20",
    "status": "working ✓",
    "source": "free-for.dev"
+  },
+  {
+   "name": "Cyber Law Academy",
+   "url": "https://www.cyberlawacademy.com/",
+   "cat": "Courses",
+   "gives": "19 free Indian law & technology courses (cyber law, DPDP, prompt engineering, cybersecurity) with quizzes, exam and verifiable certificate; 6 also in Hindi/Marathi",
+   "limit": "Lessons, exam and first online certificate free, no account; each further certificate ₹5,000 (optional)",
+   "card": "No card",
+   "tags": "cyber law india certificate hindi prompt engineering cybersecurity",
+   "added": "2026-12-21",
+   "status": "working ✓"
+  },
+  {
+   "name": "FutureSkills Prime — Data Science for Beginners",
+   "url": "https://www.futureskillsprime.in/course/data-science-for-beginners/",
+   "cat": "Courses",
+   "gives": "Free 30-hour data science course (Python, NumPy, Pandas, visualisation) by MeitY + nasscom FutureSkills Prime with joint certificate",
+   "limit": "Free course and certificate; free account needed",
+   "card": "No card",
+   "tags": "data science python india government nasscom certificate",
+   "added": "2026-12-21",
+   "status": "working ✓"
+  },
+  {
+   "name": "Runable",
+   "url": "https://runable.com/",
+   "cat": "AI Websites",
+   "gives": "AI agent that builds websites, apps, slides, images and documents from a prompt",
+   "limit": "Free plan: 1,500 credits/day, capped at 15,000/month; credits reset daily, no rollover",
+   "card": "No card",
+   "tags": "ai agent website builder slides credits",
+   "added": "2026-12-21",
+   "status": "working ✓"
+  },
+  {
+   "name": "Fireflies Scheduler",
+   "url": "https://fireflies.ai/scheduler",
+   "cat": "Free Tools",
+   "gives": "Free AI meeting booking links (Calendly alternative) managed by asking Fred, syncs Google/Outlook calendar",
+   "limit": "Free plan: 2 booking links, unlimited bookings; more links/calendars need paid Pro",
+   "card": "No card",
+   "tags": "scheduling booking calendar meetings ai",
+   "added": "2026-12-21",
+   "status": "working ✓"
   }
  ]
 }
