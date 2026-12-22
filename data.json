@@ -987,6 +987,42 @@
    "added": "2026-12-22",
    "status": "working ✓ (bot-protected)",
    "source": "Autodesk official"
+  },
+  {
+   "name": "Latitude",
+   "url": "https://latitude.so",
+   "cat": "AI Websites",
+   "gives": "Open-source (MIT) LLM observability and evaluation platform to trace, monitor, and evaluate AI agents in production. Free Starter plan includes 20K credits/month, 30-day data retention, and unlimited seats. #opensource",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "generative ai free",
+   "added": "2026-12-22",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "DeepLearning.AI Short Courses",
+   "url": "https://www.deeplearning.ai/short-courses/",
+   "cat": "Courses",
+   "gives": "Free short courses from industry-leading experts to get hands-on experience with the latest generative AI tools and techniques in an hour or less.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "education and career development free",
+   "added": "2026-12-22",
+   "status": "working ✓ (bot-protected)",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "Excalidraw",
+   "url": "https://excalidraw.com/",
+   "cat": "Free Tools",
+   "gives": "A free online drawing document web page with free save to local and export support.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "design and ui free",
+   "added": "2026-12-22",
+   "status": "working ✓",
+   "source": "free-for.dev"
   }
  ]
 }
