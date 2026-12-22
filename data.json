@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -939,6 +939,54 @@
    "added": "2026-12-21",
    "status": "working ✓",
    "source": "free-for.dev"
+  },
+  {
+   "name": "YUVA AI for All",
+   "url": "https://www.futureskillsprime.in/course/yuva-ai-for-all/",
+   "cat": "Courses",
+   "gives": "Free 4.5-hour Government of India AI course (IndiaAI Mission, MeitY) in 12 languages with certificate on completion, no coding needed",
+   "limit": "Truly free course + certificate; free FutureSkills Prime account needed",
+   "card": "No card",
+   "tags": "ai india government meity certificate beginner hindi telugu",
+   "added": "2026-12-22",
+   "status": "working ✓",
+   "source": "MeitY / FutureSkills Prime official"
+  },
+  {
+   "name": "Groq",
+   "url": "https://console.groq.com/",
+   "cat": "AI Websites",
+   "gives": "Very fast free AI API (GPT-OSS, Qwen, Whisper) for building chatbots and apps",
+   "limit": "Free plan rate limits per model (about 10 requests/min, 100/day on most models; check console) — not unlimited",
+   "card": "No card",
+   "tags": "api llm fast developer chatbot whisper",
+   "added": "2026-12-22",
+   "status": "working ✓",
+   "source": "Groq official docs"
+  },
+  {
+   "name": "OpenRouter",
+   "url": "https://openrouter.ai/",
+   "cat": "AI Websites",
+   "gives": "One API key for many AI models; models ending in :free cost nothing",
+   "limit": "Free models: 20 requests/min, 50/day (1,000/day only after buying $10 credits); other models paid",
+   "card": "No card for free models",
+   "tags": "api llm models free developer",
+   "added": "2026-12-22",
+   "status": "working ✓",
+   "source": "OpenRouter official docs"
+  },
+  {
+   "name": "Autodesk for Students",
+   "url": "https://www.autodesk.com/solutions/cad-for-students",
+   "cat": "Student Offers",
+   "gives": "Free AutoCAD, Fusion, Revit, Maya and more for verified students",
+   "limit": "Free 1-year access, renewable while eligible; student verification; education use only, not commercial",
+   "card": "No card",
+   "tags": "autocad fusion cad student engineering design",
+   "added": "2026-12-22",
+   "status": "working ✓ (bot-protected)",
+   "source": "Autodesk official"
   }
  ]
 }
