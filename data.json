@@ -186,7 +186,7 @@
    "card": "No card",
    "tags": "university",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Coursera (audit)",
@@ -219,7 +219,7 @@
    "card": "No card",
    "tags": "chatbot google",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Claude",
@@ -230,7 +230,7 @@
    "card": "No card",
    "tags": "chatbot coding",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "DeepSeek",
@@ -241,7 +241,7 @@
    "card": "No card",
    "tags": "chatbot reasoning",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Qwen Chat",
@@ -329,7 +329,7 @@
    "card": "No card",
    "tags": "design poster resume",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Leonardo AI",
@@ -340,7 +340,7 @@
    "card": "No card",
    "tags": "image generation",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Ideogram",
@@ -472,7 +472,7 @@
    "card": "No card",
    "tags": "cloud azure student",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "AWS Educate",
@@ -494,7 +494,7 @@
    "card": "No card",
    "tags": "design education",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Vercel",
@@ -740,7 +740,7 @@
    "card": "No card",
    "tags": "ai presentation ppt slides",
    "added": "2026-12-19",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "Gamma pricing"
   },
   {
@@ -800,7 +800,7 @@
    "card": "No card",
    "tags": "jee neet ugc net exam india government mock test",
    "added": "2026-12-20",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Revolte",
@@ -985,7 +985,7 @@
    "card": "No card",
    "tags": "autocad fusion cad student engineering design",
    "added": "2026-12-22",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "Autodesk official"
   },
   {
@@ -1044,7 +1044,7 @@
    "card": "No card",
    "tags": "ai 3d model generator game",
    "added": "2026-12-23",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "OpusClip",
@@ -1211,6 +1211,28 @@
    "limit": "Free forever, no account, no diagram limit, no watermark",
    "card": "No card",
    "tags": "diagram flowchart uml architecture unlimited",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "500 AI Agents Projects",
+   "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+   "cat": "AI Websites",
+   "gives": "500+ free AI agent project ideas with code and use cases",
+   "limit": "Free MIT open-source; API keys may cost — use free models",
+   "card": "No card",
+   "tags": "ai agents projects github open source mit",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "OpenAlternative",
+   "url": "https://openalternative.co/alternatives",
+   "cat": "Free Tools",
+   "gives": "Free open-source alternatives to paid software",
+   "limit": "Free to browse, no sign-in; listed tools vary, check each one",
+   "card": "No card",
+   "tags": "open source alternatives paid software free tools",
    "added": "2026-12-23",
    "status": "working ✓"
   }
