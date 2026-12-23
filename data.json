@@ -472,7 +472,7 @@
    "card": "No card",
    "tags": "cloud azure student",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "AWS Educate",
@@ -1009,7 +1009,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-22",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "free-for.dev"
   },
   {
@@ -1103,6 +1103,116 @@
    "added": "2026-12-23",
    "status": "working ✓",
    "source": "free-for.dev"
+  },
+  {
+   "name": "Exercism",
+   "url": "https://exercism.org/",
+   "cat": "Courses",
+   "gives": "Coding practice in 85 language tracks with tests + human mentoring",
+   "limit": "100% free forever, no paid tier (donations optional)",
+   "card": "No card",
+   "tags": "coding practice python javascript java mentoring",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "Salesforce Trailhead",
+   "url": "https://trailhead.salesforce.com/",
+   "cat": "Courses",
+   "gives": "Free Salesforce modules, projects, badges + practice org",
+   "limit": "All modules free; certification exams are paid, skip them",
+   "card": "No card",
+   "tags": "salesforce crm apex badges career",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn",
+   "cat": "Courses",
+   "gives": "Free Python, ML, SQL, pandas micro-courses + free certificates",
+   "limit": "All courses free, no paid tier; short 3-5 hour courses",
+   "card": "No card",
+   "tags": "python machine learning sql data certificate",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "Hugging Face Learn",
+   "url": "https://huggingface.co/learn",
+   "cat": "Courses",
+   "gives": "Free LLM, AI Agents, audio, vision courses; some free certificates",
+   "limit": "Course content free; GPU/external API use can cost, use free options",
+   "card": "No card",
+   "tags": "ai llm agents transformers certificate",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "Saylor Academy",
+   "url": "https://www.saylor.org/",
+   "cat": "Courses",
+   "gives": "100+ free college-level courses + free completion certificates",
+   "limit": "Courses + certificates free; optional proctored credit exam is paid, skip it",
+   "card": "No card",
+   "tags": "college computer science business certificate",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "HubSpot Academy",
+   "url": "https://academy.hubspot.com/",
+   "cat": "Courses",
+   "gives": "Free marketing, SEO, content, sales courses + certificates",
+   "limit": "Free account, unlimited library access; certificates expire in 1-2 years",
+   "card": "No card",
+   "tags": "marketing seo digital certificate",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "MongoDB University",
+   "url": "https://learn.mongodb.com/",
+   "cat": "Courses",
+   "gives": "Free MongoDB database courses, labs, learning paths + badges",
+   "limit": "Courses free; professional certification exam is paid, skip it",
+   "card": "No card",
+   "tags": "mongodb database backend nodejs python",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "LangChain Academy",
+   "url": "https://academy.langchain.com/",
+   "cat": "Courses",
+   "gives": "Free official LangChain + LangGraph AI agent courses",
+   "limit": "Course content always free; certification exam is paid, skip it",
+   "card": "No card",
+   "tags": "ai agents langchain langgraph rag",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "OpenStax",
+   "url": "https://openstax.org/subjects",
+   "cat": "Courses",
+   "gives": "80+ free peer-reviewed college textbooks, read online or PDF",
+   "limit": "Digital books truly free; print copies are paid, skip them",
+   "card": "No card",
+   "tags": "textbooks college maths science pdf",
+   "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "draw.io",
+   "url": "https://app.diagrams.net/",
+   "cat": "Free Tools",
+   "gives": "Unlimited free flowcharts, UML, ER and architecture diagrams",
+   "limit": "Free forever, no account, no diagram limit, no watermark",
+   "card": "No card",
+   "tags": "diagram flowchart uml architecture unlimited",
+   "added": "2026-12-23",
+   "status": "working ✓"
   }
  ]
 }
