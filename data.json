@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -10,7 +10,7 @@
    "card": "No card",
    "tags": "coding certificate web python",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "CS50 by Harvard",
@@ -65,7 +65,7 @@
    "card": "No card",
    "tags": "iit engineering india",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Microsoft Learn",
@@ -109,7 +109,7 @@
    "card": "No card",
    "tags": "networking cybersecurity python",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "IBM SkillsBuild",
@@ -153,7 +153,7 @@
    "card": "No card",
    "tags": "web javascript reference",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "W3Schools",
@@ -186,7 +186,7 @@
    "card": "No card",
    "tags": "university",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Coursera (audit)",
@@ -219,7 +219,7 @@
    "card": "No card",
    "tags": "chatbot google",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Claude",
@@ -230,7 +230,7 @@
    "card": "No card",
    "tags": "chatbot coding",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "DeepSeek",
@@ -241,7 +241,7 @@
    "card": "No card",
    "tags": "chatbot reasoning",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Qwen Chat",
@@ -296,7 +296,7 @@
    "card": "No card",
    "tags": "study notes pdf",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Google AI Studio",
@@ -307,7 +307,7 @@
    "card": "No card",
    "tags": "api gemini developer",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Hugging Face Spaces",
@@ -329,7 +329,7 @@
    "card": "No card",
    "tags": "design poster resume",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Leonardo AI",
@@ -340,7 +340,7 @@
    "card": "No card",
    "tags": "image generation",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Ideogram",
@@ -461,7 +461,7 @@
    "card": "No card",
    "tags": "ide coding student",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Azure for Students",
@@ -472,7 +472,7 @@
    "card": "No card",
    "tags": "cloud azure student",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "AWS Educate",
@@ -494,7 +494,7 @@
    "card": "No card",
    "tags": "design education",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Vercel",
@@ -527,7 +527,7 @@
    "card": "No card",
    "tags": "hosting static",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "GitHub Pages",
@@ -571,7 +571,7 @@
    "card": "No card",
    "tags": "database postgres",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "OpenCode",
@@ -593,7 +593,7 @@
    "card": "No card for local app",
    "tags": "image video open source local gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Cline",
@@ -692,7 +692,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-18",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -728,7 +728,7 @@
    "card": "No card",
    "tags": "ai certificate india samsung intel beginner",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "Samsung India official"
   },
   {
@@ -740,7 +740,7 @@
    "card": "No card",
    "tags": "ai presentation ppt slides",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "Gamma pricing"
   },
   {
@@ -776,7 +776,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -800,7 +800,7 @@
    "card": "No card",
    "tags": "jee neet ugc net exam india government mock test",
    "added": "2026-12-20",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Revolte",
@@ -845,7 +845,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-20",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -985,7 +985,7 @@
    "card": "No card",
    "tags": "autocad fusion cad student engineering design",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "Autodesk official"
   },
   {
@@ -1009,7 +1009,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1044,7 +1044,7 @@
    "card": "No card",
    "tags": "ai 3d model generator game",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "OpusClip",
@@ -1234,6 +1234,50 @@
    "card": "No card",
    "tags": "open source alternatives paid software free tools",
    "added": "2026-12-23",
+   "status": "working ✓"
+  },
+  {
+   "name": "ElevenLabs Academy",
+   "url": "https://academy.elevenlabs.io/",
+   "cat": "Courses",
+   "gives": "Free ElevenAgents 101 course: 8 modules, 28 lessons, certificate for LinkedIn",
+   "limit": "Free with ElevenLabs account (opened 21 Dec 2026); running agents for real users uses paid credits",
+   "card": "No card",
+   "tags": "voice ai agents conversational certificate elevenlabs",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "GitHub Copilot Student",
+   "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students",
+   "cat": "Student Offers",
+   "gives": "Free Copilot Student for verified students: unlimited completions + 200 AI credits/month",
+   "limit": "Needs GitHub Education verification, rechecked monthly; not full Copilot Pro, some premium models excluded",
+   "card": "No card",
+   "tags": "github copilot student coding ai free",
+   "added": "2026-12-24",
+   "status": "working ✓"
+  },
+  {
+   "name": "Notion Education Plan",
+   "url": "https://www.notion.com/en-gb/help/notion-for-education",
+   "cat": "Student Offers",
+   "gives": "Free Education Plan for college students/teachers: 10 GB storage, 100 guests, 30-day history",
+   "limit": "Needs school email as main email, WHED-listed college, re-verify yearly; full Notion AI not included",
+   "card": "No card",
+   "tags": "notion education student notes free plus",
+   "added": "2026-12-24",
+   "status": "working ✓"
+  },
+  {
+   "name": "You.com API",
+   "url": "https://you.com/pricing/web-search-apis",
+   "cat": "AI Websites",
+   "gives": "$10 free API credit at signup + $90 after verification; 100 free web-search queries/day via MCP, no account",
+   "limit": "Free signup credits expire (60 days on pricing page); paid calls $5 per 1,000 searches after credits",
+   "card": "No card",
+   "tags": "you.com api search credits mcp ai",
+   "added": "2026-12-24",
    "status": "working ✓"
   }
  ]
