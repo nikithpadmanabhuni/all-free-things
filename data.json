@@ -131,7 +131,7 @@
    "card": "No card",
    "tags": "maths science school",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "MIT OpenCourseWare",
@@ -142,7 +142,7 @@
    "card": "No card",
    "tags": "mit engineering",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "MDN Web Docs",
@@ -164,7 +164,7 @@
    "card": "No card",
    "tags": "web html css",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "HP LIFE",
@@ -175,7 +175,7 @@
    "card": "No card",
    "tags": "business certificate",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "OpenLearn",
@@ -197,7 +197,7 @@
    "card": "No card for audit",
    "tags": "university certificate",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "ChatGPT",
@@ -208,7 +208,7 @@
    "card": "No card",
    "tags": "chatbot coding writing",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Google Gemini",
@@ -252,7 +252,7 @@
    "card": "No card",
    "tags": "chatbot",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Kimi",
@@ -263,7 +263,7 @@
    "card": "No card",
    "tags": "chatbot documents",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Perplexity",
@@ -274,7 +274,7 @@
    "card": "No card",
    "tags": "search research",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Microsoft Copilot",
@@ -285,7 +285,7 @@
    "card": "No card",
    "tags": "chatbot image microsoft",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "NotebookLM",
@@ -318,7 +318,7 @@
    "card": "No card",
    "tags": "ai apps models",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Canva",
@@ -351,7 +351,7 @@
    "card": "No card",
    "tags": "image text poster",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Suno",
@@ -362,7 +362,7 @@
    "card": "No card",
    "tags": "music song",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "v0 by Vercel",
@@ -373,7 +373,7 @@
    "card": "No card",
    "tags": "website ui coding",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Bolt.new",
@@ -384,7 +384,7 @@
    "card": "No card",
    "tags": "app builder coding",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Photopea",
@@ -395,7 +395,7 @@
    "card": "No card",
    "tags": "photo editor design",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "TinyPNG",
@@ -406,7 +406,7 @@
    "card": "No card",
    "tags": "image compress",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "iLovePDF",
@@ -417,7 +417,7 @@
    "card": "No card",
    "tags": "pdf tools",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Figma",
@@ -428,7 +428,7 @@
    "card": "No card",
    "tags": "ui design prototype",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Notion",
@@ -439,7 +439,7 @@
    "card": "No card",
    "tags": "notes planner",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "GitHub Student Pack",
@@ -450,7 +450,7 @@
    "card": "No card",
    "tags": "student developer tools",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "JetBrains for Students",
@@ -483,7 +483,7 @@
    "card": "No card",
    "tags": "cloud aws student",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Canva for Education",
@@ -505,7 +505,7 @@
    "card": "No card",
    "tags": "hosting deploy website",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Netlify",
@@ -516,7 +516,7 @@
    "card": "No card",
    "tags": "hosting deploy",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Cloudflare Pages",
@@ -538,7 +538,7 @@
    "card": "No card",
    "tags": "hosting static github",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Firebase Spark",
@@ -549,7 +549,7 @@
    "card": "No card",
    "tags": "database auth app",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Supabase",
@@ -560,7 +560,7 @@
    "card": "No card",
    "tags": "database postgres auth",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Neon",
@@ -582,7 +582,7 @@
    "card": "No card for free models",
    "tags": "coding agent open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "ComfyUI",
@@ -604,7 +604,7 @@
    "card": "No card for agent/local model",
    "tags": "coding vscode open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Presenton",
@@ -615,7 +615,7 @@
    "card": "No card for open-source version",
    "tags": "presentation ppt slides open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "goose",
@@ -626,7 +626,7 @@
    "card": "No card for agent/local model",
    "tags": "ai agent automation open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Voicebox",
@@ -637,7 +637,7 @@
    "card": "No card",
    "tags": "voice speech dictation open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Zed",
@@ -648,7 +648,7 @@
    "card": "No card for Personal",
    "tags": "code editor ai open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Read Aloud",
@@ -659,7 +659,7 @@
    "card": "No card for browser voices",
    "tags": "text to speech study pdf docs gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Applied AI Course — Generative AI",
@@ -670,7 +670,7 @@
    "card": "No card",
    "tags": "generative ai certificate free course",
    "added": "2026-12-18",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Freebuff",
@@ -681,7 +681,7 @@
    "card": "No card",
    "tags": "ai coding chat agent free ads",
    "added": "2026-12-18",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Braintrust",
@@ -704,7 +704,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-18",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -833,7 +833,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-20",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -857,7 +857,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-20",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -869,7 +869,7 @@
    "card": "No card",
    "tags": "cyber law india certificate hindi prompt engineering cybersecurity",
    "added": "2026-12-21",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "FutureSkills Prime — Data Science for Beginners",
@@ -880,7 +880,7 @@
    "card": "No card",
    "tags": "data science python india government nasscom certificate",
    "added": "2026-12-21",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Runable",
@@ -891,7 +891,7 @@
    "card": "No card",
    "tags": "ai agent website builder slides credits",
    "added": "2026-12-21",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Fireflies Scheduler",
@@ -902,7 +902,7 @@
    "card": "No card",
    "tags": "scheduling booking calendar meetings ai",
    "added": "2026-12-21",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Langfuse",
@@ -913,7 +913,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-21",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -925,7 +925,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-21",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -937,7 +937,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-21",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -949,7 +949,7 @@
    "card": "No card",
    "tags": "ai india government meity certificate beginner hindi telugu",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "MeitY / FutureSkills Prime official"
   },
   {
@@ -961,7 +961,7 @@
    "card": "No card",
    "tags": "api llm fast developer chatbot whisper",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "Groq official docs"
   },
   {
@@ -973,7 +973,7 @@
    "card": "No card for free models",
    "tags": "api llm models free developer",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "OpenRouter official docs"
   },
   {
@@ -997,7 +997,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1021,7 +1021,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1033,7 +1033,7 @@
    "card": "No card",
    "tags": "ai agent research slides website credits",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Meshy",
@@ -1055,7 +1055,7 @@
    "card": "No card",
    "tags": "ai video shorts reels captions clip",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Kiro for Students",
@@ -1066,7 +1066,7 @@
    "card": "No card",
    "tags": "aws kiro student coding ide credits",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Maxim",
@@ -1077,7 +1077,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-23",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1234,7 +1234,7 @@
    "card": "No card",
    "tags": "open source alternatives paid software free tools",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "ElevenLabs Academy",
@@ -1256,7 +1256,7 @@
    "card": "No card",
    "tags": "github copilot student coding ai free",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Notion Education Plan",
@@ -1267,7 +1267,7 @@
    "card": "No card",
    "tags": "notion education student notes free plus",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "You.com API",
@@ -1277,6 +1277,182 @@
    "limit": "Free signup credits expire (60 days on pricing page); paid calls $5 per 1,000 searches after credits",
    "card": "No card",
    "tags": "you.com api search credits mcp ai",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Wan2.2",
+   "url": "https://github.com/Wan-Video/Wan2.2",
+   "cat": "AI Websites",
+   "gives": "Free open-source AI video generation model, unlimited on your own GPU",
+   "limit": "Needs strong NVIDIA GPU + setup; hosted sites charge credits",
+   "card": "No card",
+   "tags": "ai video generation open source wan gpu",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "WhisperX",
+   "url": "https://github.com/m-bain/whisperX",
+   "cat": "AI Websites",
+   "gives": "Free speech-to-text with word timestamps + speaker labels, unlimited self-hosted",
+   "limit": "GPU best, CPU slow; you install Python/models yourself",
+   "card": "No card",
+   "tags": "speech to text captions whisper subtitles",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Chatterbox TTS",
+   "url": "https://github.com/resemble-ai/chatterbox",
+   "cat": "AI Websites",
+   "gives": "Free MIT text-to-speech + voice cloning, unlimited self-hosted, commercial OK",
+   "limit": "Needs local install; clone only voices you have rights to",
+   "card": "No card",
+   "tags": "tts voice clone speech ai",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Stable Diffusion",
+   "url": "https://github.com/CompVis/stable-diffusion",
+   "cat": "AI Websites",
+   "gives": "Free open-source AI image generation, unlimited on your own GPU",
+   "limit": "Needs GPU + setup (use ComfyUI); model license has use restrictions, hosted sites charge",
+   "card": "No card",
+   "tags": "ai image generation stable diffusion gpu",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "HyperFrames",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "cat": "Free Tools",
+   "gives": "Free open-source HTML-to-video rendering framework for programmatic videos",
+   "limit": "Developer tool, you code the video; not a one-click editor",
+   "card": "No card",
+   "tags": "html video render animation code",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Manim",
+   "url": "https://github.com/ManimCommunity/manim",
+   "cat": "Free Tools",
+   "gives": "Free MIT Python library for math/animation explainer videos, unlimited",
+   "limit": "You write Python code; CPU OK, rendering takes time",
+   "card": "No card",
+   "tags": "animation math video python manim",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Blender MCP",
+   "url": "https://github.com/ahujasid/mcp-for-blender",
+   "cat": "Free Tools",
+   "gives": "Free MCP bridge so AI can control Blender 3D (Blender itself is free)",
+   "limit": "Needs desktop Blender + MCP client setup",
+   "card": "No card",
+   "tags": "blender 3d mcp ai",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "Three.js",
+   "url": "https://threejs.org/",
+   "cat": "Free Tools",
+   "gives": "Free MIT 3D graphics library for websites, unlimited commercial use",
+   "limit": "Developer library, you write JavaScript",
+   "card": "No card",
+   "tags": "3d web javascript threejs",
+   "added": "2026-12-24",
+   "status": "working ✓"
+  },
+  {
+   "name": "FFmpeg",
+   "url": "https://ffmpeg.org/",
+   "cat": "Free Tools",
+   "gives": "Free open-source video/audio converter, cutter, compressor engine, unlimited",
+   "limit": "Command-line tool; check LGPL/GPL build license for redistribution",
+   "card": "No card",
+   "tags": "video convert compress ffmpeg",
+   "added": "2026-12-24",
+   "status": "working ✓"
+  },
+  {
+   "name": "MoviePy",
+   "url": "https://github.com/Zulko/moviepy",
+   "cat": "Free Tools",
+   "gives": "Free MIT Python video editing library, unlimited automation",
+   "limit": "You write Python; slower than FFmpeg for big files",
+   "card": "No card",
+   "tags": "python video editing automation moviepy",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "LosslessCut",
+   "url": "https://github.com/mifi/lossless-cut",
+   "cat": "Free Tools",
+   "gives": "Free GPL desktop video trimmer with no re-encoding, unlimited",
+   "limit": "Desktop app download; cuts at keyframes for lossless mode",
+   "card": "No card",
+   "tags": "video trim cut lossless desktop",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "yt-dlp",
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "cat": "Free Tools",
+   "gives": "Free open-source video/audio downloader for sites you are allowed to download from",
+   "limit": "Use only for own/allowed/public-domain content, not copyrighted piracy",
+   "card": "No card",
+   "tags": "download video audio yt-dlp",
+   "added": "2026-12-24",
+   "status": "working ✓ (bot-protected)"
+  },
+  {
+   "name": "LibreOffice",
+   "url": "https://www.libreoffice.org/",
+   "cat": "Free Tools",
+   "gives": "Free Word/Excel/PowerPoint alternative (Writer, Calc, Impress), unlimited",
+   "limit": "Desktop install; some complex MS Office formatting may differ",
+   "card": "No card",
+   "tags": "word excel powerpoint office documents",
+   "added": "2026-12-24",
+   "status": "working ✓"
+  },
+  {
+   "name": "Jellyfin",
+   "url": "https://jellyfin.org/",
+   "cat": "Free Tools",
+   "gives": "Free GPL self-hosted media server for your own movies/shows, unlimited",
+   "limit": "Your own files + home server/storage only; no Netflix content included",
+   "card": "No card",
+   "tags": "media server movies self hosted jellyfin",
+   "added": "2026-12-24",
+   "status": "working ✓"
+  },
+  {
+   "name": "Krita",
+   "url": "https://krita.org/",
+   "cat": "Free Tools",
+   "gives": "Free GPL Photoshop-style painting and image editing, unlimited",
+   "limit": "Desktop install; painting-focused, not full Photoshop clone",
+   "card": "No card",
+   "tags": "photoshop painting drawing krita",
+   "added": "2026-12-24",
+   "status": "working ✓"
+  },
+  {
+   "name": "Immich",
+   "url": "https://immich.app/",
+   "cat": "Free Tools",
+   "gives": "Free AGPL self-hosted Google Photos alternative, unlimited on your server",
+   "limit": "Needs home server/storage + your own backups",
+   "card": "No card",
+   "tags": "photos backup self hosted immich",
    "added": "2026-12-24",
    "status": "working ✓"
   },
