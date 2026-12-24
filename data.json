@@ -10,7 +10,7 @@
    "card": "No card",
    "tags": "coding certificate web python",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "CS50 by Harvard",
@@ -65,7 +65,7 @@
    "card": "No card",
    "tags": "iit engineering india",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Microsoft Learn",
@@ -109,7 +109,7 @@
    "card": "No card",
    "tags": "networking cybersecurity python",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "IBM SkillsBuild",
@@ -153,7 +153,7 @@
    "card": "No card",
    "tags": "web javascript reference",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "W3Schools",
@@ -296,7 +296,7 @@
    "card": "No card",
    "tags": "study notes pdf",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Google AI Studio",
@@ -307,7 +307,7 @@
    "card": "No card",
    "tags": "api gemini developer",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Hugging Face Spaces",
@@ -461,7 +461,7 @@
    "card": "No card",
    "tags": "ide coding student",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Azure for Students",
@@ -472,7 +472,7 @@
    "card": "No card",
    "tags": "cloud azure student",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "AWS Educate",
@@ -527,7 +527,7 @@
    "card": "No card",
    "tags": "hosting static",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "GitHub Pages",
@@ -571,7 +571,7 @@
    "card": "No card",
    "tags": "database postgres",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "OpenCode",
@@ -593,7 +593,7 @@
    "card": "No card for local app",
    "tags": "image video open source local gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Cline",
@@ -692,7 +692,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-18",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "free-for.dev"
   },
   {
@@ -728,7 +728,7 @@
    "card": "No card",
    "tags": "ai certificate india samsung intel beginner",
    "added": "2026-12-19",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "Samsung India official"
   },
   {
@@ -776,7 +776,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-19",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "free-for.dev"
   },
   {
@@ -845,7 +845,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-20",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "free-for.dev"
   },
   {
@@ -1190,7 +1190,7 @@
    "card": "No card",
    "tags": "ai agents langchain langgraph rag",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "OpenStax",
@@ -1245,7 +1245,7 @@
    "card": "No card",
    "tags": "voice ai agents conversational certificate elevenlabs",
    "added": "2026-12-24",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "GitHub Copilot Student",
@@ -1279,6 +1279,42 @@
    "tags": "you.com api search credits mcp ai",
    "added": "2026-12-24",
    "status": "working ✓"
+  },
+  {
+   "name": "Mediaworkbench.ai",
+   "url": "https://mediaworkbench.ai",
+   "cat": "AI Websites",
+   "gives": "MediaWorkbench.ai offers 100,000 free words for Azure OpenAI, DeepSeek, and Google Gemini models, enabling users to access powerful tools for code generation, deep research, and image creation.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "generative ai free",
+   "added": "2026-12-24",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "DevNet Academy",
+   "url": "https://devnet-academy.com/",
+   "cat": "Courses",
+   "gives": "Free, self-paced training for the Cisco DevNet Expert / CCIE Automation certification. Covers Python Click and Flask-RESTx.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "education and career development free",
+   "added": "2026-12-24",
+   "status": "working ✓",
+   "source": "free-for.dev"
+  },
+  {
+   "name": "JoyDemo",
+   "url": "https://joydemo.com",
+   "cat": "Free Tools",
+   "gives": "Create interactive and clickable demos of your website or app. Free with unlimited demos and unlimited views.",
+   "limit": "Free tier (via free-for.dev list) — check exact limits on site",
+   "card": "Check on site",
+   "tags": "design and ui free",
+   "added": "2026-12-24",
+   "status": "working ✓",
+   "source": "free-for.dev"
   }
  ]
 }
