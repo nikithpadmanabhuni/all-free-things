@@ -1,5 +1,5 @@
 # All Free Things
-136 tested free links: 43 free courses, 45 free AI websites, 32 free tools, 9 student offers, 7 free hosting
+139 tested free links: 44 free courses, 46 free AI websites, 33 free tools, 9 student offers, 7 free hosting
 Made by Nikith Padmanabhuni, Web & App Developer, Ongole. Portfolio: https://nikithpadmanabhuni.vercel.app/
 Data: https://all-free-things-nikith.vercel.app/data.json
 
