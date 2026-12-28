@@ -1,5 +1,5 @@
 # All Free Things
-152 tested free links: 47 free courses, 51 free AI websites, 37 free tools, 9 student offers, 8 free hosting— honest limits, daily updates, new UI with light/dark mode.
+155 tested free links: 48 free courses, 52 free AI websites, 38 free tools, 9 student offers, 8 free hosting— honest limits, daily updates, new UI with light/dark mode.
 Live: https://all-free-things-nikith.vercel.app/
 made by nikith padmanabhuni · Portfolio https://nikithpadmanabhuni.vercel.app/
 ## Automatic daily research (the website updates itself)
