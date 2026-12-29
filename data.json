@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -109,7 +109,7 @@
    "card": "No card",
    "tags": "networking cybersecurity python",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "IBM SkillsBuild",
@@ -274,7 +274,7 @@
    "card": "No card",
    "tags": "search research",
    "added": "2026-12-17",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "Microsoft Copilot",
@@ -285,7 +285,7 @@
    "card": "No card",
    "tags": "chatbot image microsoft",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "NotebookLM",
@@ -296,7 +296,7 @@
    "card": "No card",
    "tags": "study notes pdf",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Google AI Studio",
@@ -307,7 +307,7 @@
    "card": "No card",
    "tags": "api gemini developer",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Hugging Face Spaces",
@@ -351,7 +351,7 @@
    "card": "No card",
    "tags": "image text poster",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Suno",
@@ -362,7 +362,7 @@
    "card": "No card",
    "tags": "music song",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "v0 by Vercel",
@@ -384,7 +384,7 @@
    "card": "No card",
    "tags": "app builder coding",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Photopea",
@@ -395,7 +395,7 @@
    "card": "No card",
    "tags": "photo editor design",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "TinyPNG",
@@ -406,7 +406,7 @@
    "card": "No card",
    "tags": "image compress",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "iLovePDF",
@@ -417,7 +417,7 @@
    "card": "No card",
    "tags": "pdf tools",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Figma",
@@ -428,7 +428,7 @@
    "card": "No card",
    "tags": "ui design prototype",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Notion",
@@ -439,7 +439,7 @@
    "card": "No card",
    "tags": "notes planner",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "GitHub Student Pack",
@@ -450,7 +450,7 @@
    "card": "No card",
    "tags": "student developer tools",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "JetBrains for Students",
@@ -461,7 +461,7 @@
    "card": "No card",
    "tags": "ide coding student",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Azure for Students",
@@ -472,7 +472,7 @@
    "card": "No card",
    "tags": "cloud azure student",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "AWS Educate",
@@ -483,7 +483,7 @@
    "card": "No card",
    "tags": "cloud aws student",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Canva for Education",
@@ -505,7 +505,7 @@
    "card": "No card",
    "tags": "hosting deploy website",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Netlify",
@@ -516,7 +516,7 @@
    "card": "No card",
    "tags": "hosting deploy",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Cloudflare Pages",
@@ -527,7 +527,7 @@
    "card": "No card",
    "tags": "hosting static",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "GitHub Pages",
@@ -538,7 +538,7 @@
    "card": "No card",
    "tags": "hosting static github",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Firebase Spark",
@@ -549,7 +549,7 @@
    "card": "No card",
    "tags": "database auth app",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Supabase",
@@ -560,7 +560,7 @@
    "card": "No card",
    "tags": "database postgres auth",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Neon",
@@ -571,7 +571,7 @@
    "card": "No card",
    "tags": "database postgres",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "OpenCode",
@@ -582,7 +582,7 @@
    "card": "No card for free models",
    "tags": "coding agent open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "ComfyUI",
@@ -593,7 +593,7 @@
    "card": "No card for local app",
    "tags": "image video open source local gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Cline",
@@ -626,7 +626,7 @@
    "card": "No card for agent/local model",
    "tags": "ai agent automation open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Voicebox",
@@ -637,7 +637,7 @@
    "card": "No card",
    "tags": "voice speech dictation open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Zed",
@@ -648,7 +648,7 @@
    "card": "No card for Personal",
    "tags": "code editor ai open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Read Aloud",
@@ -659,7 +659,7 @@
    "card": "No card for browser voices",
    "tags": "text to speech study pdf docs gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Applied AI Course — Generative AI",
@@ -670,7 +670,7 @@
    "card": "No card",
    "tags": "generative ai certificate free course",
    "added": "2026-12-18",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Freebuff",
@@ -681,7 +681,7 @@
    "card": "No card",
    "tags": "ai coding chat agent free ads",
    "added": "2026-12-18",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Braintrust",
@@ -692,7 +692,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-18",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -704,7 +704,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-18",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -716,7 +716,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-18",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -728,7 +728,7 @@
    "card": "No card",
    "tags": "ai certificate india samsung intel beginner",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "Samsung India official"
   },
   {
@@ -752,7 +752,7 @@
    "card": "No card",
    "tags": "design ui figma open source prototype",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "Penpot pricing"
   },
   {
@@ -764,7 +764,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -776,7 +776,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -788,7 +788,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-19",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -811,7 +811,7 @@
    "card": "No card",
    "tags": "ai coding agent software workflow github",
    "added": "2026-12-20",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Spur Monocle Community",
@@ -822,7 +822,7 @@
    "card": "No card",
    "tags": "bot ai traffic security website cloudflare",
    "added": "2026-12-20",
-   "status": "check: HTTP 429"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Gonka Broker",
@@ -833,7 +833,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-20",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -845,7 +845,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-20",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -857,7 +857,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-20",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1009,7 +1009,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-22",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1113,7 +1113,7 @@
    "card": "No card",
    "tags": "coding practice python javascript java mentoring",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Salesforce Trailhead",
@@ -1157,7 +1157,7 @@
    "card": "No card",
    "tags": "college computer science business certificate",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "HubSpot Academy",
@@ -1168,7 +1168,7 @@
    "card": "No card",
    "tags": "marketing seo digital certificate",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "MongoDB University",
@@ -1179,7 +1179,7 @@
    "card": "No card",
    "tags": "mongodb database backend nodejs python",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "LangChain Academy",
@@ -1190,7 +1190,7 @@
    "card": "No card",
    "tags": "ai agents langchain langgraph rag",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "OpenStax",
@@ -1201,7 +1201,7 @@
    "card": "No card",
    "tags": "textbooks college maths science pdf",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "draw.io",
@@ -1212,7 +1212,7 @@
    "card": "No card",
    "tags": "diagram flowchart uml architecture unlimited",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "500 AI Agents Projects",
@@ -1234,7 +1234,7 @@
    "card": "No card",
    "tags": "open source alternatives paid software free tools",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "ElevenLabs Academy",
@@ -1245,7 +1245,7 @@
    "card": "No card",
    "tags": "voice ai agents conversational certificate elevenlabs",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "GitHub Copilot Student",
@@ -1256,7 +1256,7 @@
    "card": "No card",
    "tags": "github copilot student coding ai free",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Notion Education Plan",
@@ -1267,7 +1267,7 @@
    "card": "No card",
    "tags": "notion education student notes free plus",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "You.com API",
@@ -1278,7 +1278,7 @@
    "card": "No card",
    "tags": "you.com api search credits mcp ai",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Wan2.2",
@@ -1465,7 +1465,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-24",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1477,7 +1477,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-24",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1489,7 +1489,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-24",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1501,7 +1501,7 @@
    "card": "No card",
    "tags": "ai basics certificate helsinki beginner course",
    "added": "2026-12-25",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Claude Academy",
@@ -1512,7 +1512,7 @@
    "card": "No card",
    "tags": "claude anthropic ai fluency claude code badge course",
    "added": "2026-12-25",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Game-Anything",
@@ -1534,7 +1534,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-25",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1546,7 +1546,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-25",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1558,7 +1558,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-25",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1581,7 +1581,7 @@
    "card": "No card",
    "tags": "grok ai agents course badge certificate spacexsi",
    "added": "2026-12-26",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Mistral Vibe",
@@ -1592,7 +1592,7 @@
    "card": "No card",
    "tags": "mistral vibe le chat ai chat coding agent free",
    "added": "2026-12-26",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Portkey",
@@ -1603,7 +1603,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-26",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1627,7 +1627,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-26",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1639,7 +1639,7 @@
    "card": "No card",
    "tags": "jellykit pdf image video json invoice calculator browser tools free local",
    "added": "2026-12-27",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Reverhost",
@@ -1650,7 +1650,7 @@
    "card": "No card",
    "tags": "hosting deploy postgres backend free",
    "added": "2026-12-28",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Second Brain for AI",
@@ -1661,7 +1661,7 @@
    "card": "No card",
    "tags": "memory mcp claude chatgpt cursor open source",
    "added": "2026-12-28",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "GoalKicker",
@@ -1672,7 +1672,7 @@
    "card": "No card",
    "tags": "goal planner productivity ai",
    "added": "2026-12-28",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "ReportGPT",
@@ -1683,7 +1683,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-27",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1695,7 +1695,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-27",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1707,7 +1707,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-27",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1719,7 +1719,7 @@
    "card": "Check on site",
    "tags": "generative ai free",
    "added": "2026-12-28",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1731,7 +1731,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-28",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1743,8 +1743,19 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-28",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
+  },
+  {
+   "name": "Andhra Pradesh AI Living Labs",
+   "url": "https://ailivinglabs.ap.gov.in/",
+   "cat": "Courses",
+   "gives": "AP government AI skilling platform for students: courses, hackathon arena, Telugu-first models",
+   "limit": "Free AI skilling announced; some courses coming soon, GPU compute access/pricing check on official site - not unlimited free GPU",
+   "card": "Check on site",
+   "tags": "india andhra pradesh government ai students telugu hackathon",
+   "added": "2026-12-29",
+   "status": "working ✓ (bot-protected)"
   }
  ]
 }
