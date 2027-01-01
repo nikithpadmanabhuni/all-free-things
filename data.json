@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -1908,6 +1908,30 @@
    "added": "2026-12-31",
    "status": "working ✓",
    "source": "free-for.dev"
+  },
+  {
+   "name": "Bloodmotion",
+   "url": "https://github.com/bikinmotion/bloodmotion",
+   "cat": "Free Tools",
+   "gives": "Free open-source (Apache-2.0) tool that turns HTML/CSS animations into MP4/WebM/GIF video without Chrome or GPU.",
+   "limit": "Very new software; WebGL not on Mac yet; only render pages you trust",
+   "card": "No card",
+   "tags": "video animation html css open source free",
+   "added": "2027-01-01",
+   "status": "working ✓",
+   "source": "daily research"
+  },
+  {
+   "name": "Mergestorm Vortex",
+   "url": "https://mergestorm.ai/pricing",
+   "cat": "Free Tools",
+   "gives": "AI code review for GitHub pull requests, read-only access.",
+   "limit": "Free plan: 40 credits/month on public repos; private repos 14-day trial then 10 credits/month",
+   "card": "No card",
+   "tags": "ai code review github pull request free",
+   "added": "2027-01-01",
+   "status": "working ✓",
+   "source": "daily research"
   }
  ]
 }
