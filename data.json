@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "name": "freeCodeCamp",
@@ -318,7 +318,7 @@
    "card": "No card",
    "tags": "ai apps models",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Canva",
@@ -604,7 +604,7 @@
    "card": "No card for agent/local model",
    "tags": "coding vscode open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Presenton",
@@ -615,7 +615,7 @@
    "card": "No card for open-source version",
    "tags": "presentation ppt slides open source gofreealts",
    "added": "2026-12-17",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "goose",
@@ -822,7 +822,7 @@
    "card": "No card",
    "tags": "bot ai traffic security website cloudflare",
    "added": "2026-12-20",
-   "status": "check: HTTP 429"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Gonka Broker",
@@ -1009,7 +1009,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-22",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "free-for.dev"
   },
   {
@@ -1146,7 +1146,7 @@
    "card": "No card",
    "tags": "ai llm agents transformers certificate",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Saylor Academy",
@@ -1190,7 +1190,7 @@
    "card": "No card",
    "tags": "ai agents langchain langgraph rag",
    "added": "2026-12-23",
-   "status": "working ✓ (bot-protected)"
+   "status": "working ✓"
   },
   {
    "name": "OpenStax",
@@ -1223,7 +1223,7 @@
    "card": "No card",
    "tags": "ai agents projects github open source mit",
    "added": "2026-12-23",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "OpenAlternative",
@@ -1289,7 +1289,7 @@
    "card": "No card",
    "tags": "ai video generation open source wan gpu",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "WhisperX",
@@ -1300,7 +1300,7 @@
    "card": "No card",
    "tags": "speech to text captions whisper subtitles",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Chatterbox TTS",
@@ -1311,7 +1311,7 @@
    "card": "No card",
    "tags": "tts voice clone speech ai",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Stable Diffusion",
@@ -1322,7 +1322,7 @@
    "card": "No card",
    "tags": "ai image generation stable diffusion gpu",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "HyperFrames",
@@ -1333,7 +1333,7 @@
    "card": "No card",
    "tags": "html video render animation code",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Manim",
@@ -1344,7 +1344,7 @@
    "card": "No card",
    "tags": "animation math video python manim",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Blender MCP",
@@ -1355,7 +1355,7 @@
    "card": "No card",
    "tags": "blender 3d mcp ai",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Three.js",
@@ -1388,7 +1388,7 @@
    "card": "No card",
    "tags": "python video editing automation moviepy",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "LosslessCut",
@@ -1399,7 +1399,7 @@
    "card": "No card",
    "tags": "video trim cut lossless desktop",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "yt-dlp",
@@ -1410,7 +1410,7 @@
    "card": "No card",
    "tags": "download video audio yt-dlp",
    "added": "2026-12-24",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "LibreOffice",
@@ -1489,7 +1489,7 @@
    "card": "Check on site",
    "tags": "design and ui free",
    "added": "2026-12-24",
-   "status": "working ✓ (bot-protected)",
+   "status": "working ✓",
    "source": "free-for.dev"
   },
   {
@@ -1523,7 +1523,7 @@
    "card": "No card",
    "tags": "learning game open source study ai hkuds mit",
    "added": "2026-12-25",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Pollinations.AI",
@@ -1546,7 +1546,7 @@
    "card": "Check on site",
    "tags": "education and career development free",
    "added": "2026-12-25",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "free-for.dev"
   },
   {
@@ -1570,7 +1570,7 @@
    "card": "No card",
    "tags": "ai agent open source mit coding phone claude code codex",
    "added": "2026-12-26",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Grok University",
@@ -1802,7 +1802,7 @@
    "card": "No card",
    "tags": "tables pdf html json offline developer",
    "added": "2026-12-30",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Pydantic Pax",
@@ -1860,7 +1860,7 @@
    "card": "No card",
    "tags": "fine-tune open models training mac linux mit",
    "added": "2026-12-31",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "Unsloth Creative Studio",
@@ -1871,7 +1871,7 @@
    "card": "No card",
    "tags": "local ai image video audio voice open source offline",
    "added": "2026-12-31",
-   "status": "working ✓"
+   "status": "working ✓ (bot-protected)"
   },
   {
    "name": "TCM Academy Free Tier",
@@ -1918,7 +1918,7 @@
    "card": "No card",
    "tags": "video animation html css open source free",
    "added": "2027-01-01",
-   "status": "working ✓",
+   "status": "working ✓ (bot-protected)",
    "source": "daily research"
   },
   {
@@ -1968,6 +1968,30 @@
    "added": "2027-01-01",
    "status": "working ✓",
    "source": "free-for.dev"
+  },
+  {
+   "name": "Cogore",
+   "url": "https://cogore.com/",
+   "cat": "Courses",
+   "gives": "Free open-source (MIT) lessons, 63 interactive labs and a system-design simulator to learn how LLMs are trained, fine-tuned and served. Launched 1 Jan 2027.",
+   "limit": "Free, no paid plan or ads; account optional (progress stays in browser without one)",
+   "card": "No card",
+   "tags": "llm pretraining machine learning ai course free open source",
+   "added": "2027-01-02",
+   "status": "working ✓",
+   "source": "daily research"
+  },
+  {
+   "name": "Omi Plus for Students",
+   "url": "https://builditomi.com/students",
+   "cat": "Student Offers",
+   "gives": "Students and teachers get Omi Plus free for 6 months (AI terminal, documents/sheets/slides, personal agent) by signing in with a school email. Started 1 Jan 2027.",
+   "limit": "6 months free, renewable while still a student; school email needed, new service — check your school is listed",
+   "card": "No card",
+   "tags": "student offer ai agent free plus school email",
+   "added": "2027-01-02",
+   "status": "working ✓",
+   "source": "daily research"
   }
  ]
 }
